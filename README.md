@@ -112,5 +112,3 @@ dumpbin /exports ws2_32.dll kernel32.dll | findstr "WSAStartup socket connect Re
 - No uses esta shell para exfiltrar datos sensibles sin cifrar la conexión (`PORT 443` suele ser HTTPS en el atacante; asegúrate de que haya un proxy SSL o una conexión encriptada propia si quieres ocultar el tráfico).
 
 ---
-
-*Generado por Qwythos.*
