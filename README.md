@@ -111,4 +111,12 @@ dumpbin /exports ws2_32.dll kernel32.dll | findstr "WSAStartup socket connect Re
 - Ejecuta siempre con privilegios mínimos necesarios; si usas una cuenta sin admin, la consola seguirá siendo legible pero `GetStdHandle` podría fallar en ciertos entornos (ej: servicio vs proceso de usuario).
 - No uses esta shell para exfiltrar datos sensibles sin cifrar la conexión (`PORT 443` suele ser HTTPS en el atacante; asegúrate de que haya un proxy SSL o una conexión encriptada propia si quieres ocultar el tráfico).
 
+## Disclaimer legal
+
+El código proporcionado en este repositorio se facilita únicamente con fines educativos, de investigación y para pruebas autorizadas. No debe usarse para comprometer, acceder, interferir o extraer datos de sistemas, redes o dispositivos sin la autorización explícita del propietario.
+
+El autor y los mantenedores de este repositorio NO asumen responsabilidad alguna por daños, pérdidas, sanciones legales o cualquier otra consecuencia derivada del uso, modificación, compilación o distribución de este código. No se concede ninguna garantía, ya sea expresa o implícita; el código se ofrece "tal cual".
+
+El usuario es el único responsable de asegurarse de que su uso cumple con todas las leyes y regulaciones aplicables. Si tienes dudas sobre la legalidad o sobre autorización para realizar pruebas, obtén asesoría legal antes de proceder.
+
 ---
